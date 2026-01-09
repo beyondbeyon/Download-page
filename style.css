@@ -1,0 +1,156 @@
+:root {
+  --bg: #1a1a1a;
+  --paper: url("assets/Scoll.jpeg");
+  --accent: #c98b3a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Cinzel', serif;
+  background: var(--paper) center / cover fixed;
+  color: #111;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #f5e6c8;
+  text-align: center;
+}
+
+.title {
+  font-size: 4rem;
+  letter-spacing: 0.3rem;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
+
+/* SECTIONS */
+section {
+  padding: 6rem 10%;
+}
+
+.parallax {
+  background: var(--paper) center / cover fixed;
+}
+
+.standard {
+  background: rgba(255, 248, 230, 0.85);
+}
+
+h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+}
+
+p {
+  max-width: 800px;
+  line-height: 1.7;
+  font-size: 1.1rem;
+}
+
+/* FEATURES */
+.features {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.2rem;
+}
+
+.features div {
+  background: rgba(0,0,0,0.1);
+  padding: 1rem;
+  text-align: center;
+}
+
+/* DEV GRID */
+.dev-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.photo-stack {
+  position: relative;
+  height: 300px;
+}
+
+.photo-stack img {
+  position: absolute;
+  width: 70%;
+  border: 4px solid #fff;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+.photo-stack img:nth-child(1) { transform: rotate(-6deg); top: 0; left: 0; }
+.photo-stack img:nth-child(2) { transform: rotate(4deg); top: 20px; left: 60px; }
+.photo-stack img:nth-child(3) { transform: rotate(-2deg); top: 40px; left: 120px; }
+
+/* DOWNLOAD */
+.download {
+  text-align: center;
+}
+
+.download-btn {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 1rem 2.5rem;
+  background: var(--accent);
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 0.1rem;
+  transition: transform 0.2s;
+}
+
+.download-btn:hover {
+  transform: scale(1.05);
+}
+
+.features i {
+  margin-right: 0.6rem;
+  color: #c98b3a;
+  font-size: 1.2rem;
+  vertical-align: middle;
+}
+
+.dev-notes-list {
+  margin-left: 2.5rem;
+  padding-left: 1rem;
+  line-height: 1.6;
+}
+
+/* FOOTER */
+footer {
+  background: rgba(0,0,0,0.8);
+  color: #ccc;
+  text-align: center;
+  padding: 2rem;
+}
